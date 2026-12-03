@@ -1,0 +1,35 @@
+group,file,profile,qty,bbox_mm,watertight,fits_250,fits_245,grams,material,layer_mm,walls,infill_pct,orientation,supports
+chassis,chassis_tub,tub,1,210.5 x 170.0 x 51.0,True,True,True,108.6,"PETG (tough, slightly flexible on impacts)",0.24,4,25,floor down,none
+chassis,top_cover,cover,1,195.0 x 170.0 x 3.0,True,True,True,28.7,PLA,0.2,3,15,top face down,none
+chassis,side_panel_left,panel,1,44.0 x 23.0 x 3.0,True,True,True,1.3,PLA / TPU (bumper),0.2,3,20,flat,none
+chassis,side_panel_right,panel,1,44.0 x 23.0 x 3.0,True,True,True,1.3,PLA / TPU (bumper),0.2,3,20,flat,none
+chassis,nose_panel_left,panel,1,55.2 x 44.0 x 39.5,True,True,True,3.7,PLA / TPU (bumper),0.2,3,20,flat,none
+chassis,nose_panel_right,panel,1,55.2 x 44.0 x 39.5,True,True,True,3.7,PLA / TPU (bumper),0.2,3,20,flat,none
+chassis,rear_bumper,panel,1,150.0 x 44.0 x 3.0,True,True,True,8.3,PLA / TPU (bumper),0.2,3,20,flat,none
+chassis,drive_motor_mount_left,mount,1,40.0 x 35.0 x 16.0,True,True,True,5.0,PETG,0.2,4,50,base down,none
+chassis,drive_motor_mount_right,mount,1,40.0 x 35.0 x 16.0,True,True,True,5.0,PETG,0.2,4,50,base down,none
+chassis,front_motor_mount,mount,1,32.0 x 26.0 x 14.0,True,True,True,3.5,PETG,0.2,4,50,base down,none
+chassis,gear_30T_motor,gear,1,32.0 x 31.9 x 6.0,True,True,True,5.0,PETG / nylon,0.12,3,100,flat,none
+chassis,gear_30T_hex,gear,1,32.0 x 31.9 x 6.0,True,True,True,4.9,PETG / nylon,0.12,3,100,flat,none
+chassis,gear_guard,mount,1,37.0 x 31.0 x 12.0,True,True,True,3.9,PETG,0.2,4,50,base down,none
+chassis,wheel_hub,wheel,2,56.0 x 55.8 x 20.0,True,True,True,27.8,PETG hub + TPU 95A tyre,0.2,4,40,flat,none
+chassis,tyre_TPU,wheel,2,64.0 x 63.8 x 18.0,True,True,True,9.7,PETG hub + TPU 95A tyre,0.2,4,40,flat,none
+chassis,electronics_tray,tray,1,110.0 x 70.0 x 7.5,True,True,True,8.5,PLA,0.2,3,20,flat,none
+chassis,battery_strap_bar,tray,1,66.0 x 10.0 x 4.0,True,True,True,1.0,PLA,0.2,3,20,flat,none
+chassis,front_skid,mount,1,40.0 x 24.0 x 4.0,True,True,True,2.5,PETG,0.2,4,50,base down,none
+chassis,attachment_adapter_plate,attach,4,54.0 x 16.0 x 4.0,True,True,True,1.7,PLA (PETG for arms),0.2,4,30,flat,none
+scoop,scoop_arm,attach,2,89.0 x 19.5 x 6.0,True,True,True,2.9,PLA (PETG for arms),0.2,4,30,flat,none
+scoop,scoop_tray,attach,1,76.0 x 60.0 x 25.0,True,True,True,11.5,PLA (PETG for arms),0.2,4,30,flat,none
+wedge,wedge_body,attach,1,55.0 x 54.0 x 22.5,True,True,True,11.6,PLA (PETG for arms),0.2,4,30,flat,none
+wedge,wedge_flap,attach,1,40.0 x 38.0 x 16.0,True,True,True,6.9,PLA (PETG for arms),0.2,4,30,flat,none
+grabber,grabber_base,attach,1,52.0 x 40.0 x 8.0,True,True,True,8.6,PLA (PETG for arms),0.2,4,30,flat,none
+grabber,grabber_jaw_left,attach,1,57.6 x 24.4 x 8.0,True,True,True,2.3,PLA (PETG for arms),0.2,4,30,flat,none
+grabber,grabber_jaw_right,attach,1,57.6 x 24.4 x 8.0,True,True,True,2.3,PLA (PETG for arms),0.2,4,30,flat,none
+grabber,grabber_crank,attach,1,31.0 x 18.0 x 6.0,True,True,True,1.1,PLA (PETG for arms),0.2,4,30,flat,none
+grabber,grabber_slider,attach,1,21.0 x 17.0 x 14.0,True,True,True,0.6,PLA (PETG for arms),0.2,4,30,flat,none
+grabber,grabber_link,attach,2,28.0 x 6.0 x 3.0,True,True,True,0.2,PLA (PETG for arms),0.2,4,30,flat,none
+spinner,spinner_frame_a,attach,1,68.0 x 48.0 x 3.0,True,True,True,3.7,PLA (PETG for arms),0.2,4,30,flat,none
+spinner,spinner_frame_b,attach,1,68.0 x 48.0 x 3.0,True,True,True,3.7,PLA (PETG for arms),0.2,4,30,flat,none
+spinner,spinner_hub,attach,1,24.0 x 24.0 x 18.0,True,True,True,2.8,PLA (PETG for arms),0.2,4,30,flat,none
+spinner,spinner_guard_cage,guard,1,83.6 x 41.3 x 26.0,True,True,True,2.9,PLA,0.2,3,20,,none
+spinner,foam_paddle_template,foam,4,22.0 x 16.0 x 8.0,True,True,True,0.0,"EVA / PU foam (cut, not printed)",0.2,3,0,-,-

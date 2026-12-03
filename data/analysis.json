@@ -1,0 +1,120 @@
+{
+ "mass_g": 732,
+ "mass_with_attachment_kg": 0.792,
+ "performance": {
+  "v_top": 0.974494801862031,
+  "F_stall": 25.06171875,
+  "F_trac": 4.9706092800000015,
+  "traction_limited": 1.0,
+  "a0": 5.9841000000000015,
+  "I_cruise": 0.24102429979029272,
+  "I_push": 1.0751850621929115,
+  "ramp_deg": 37.58950296485687,
+  "T_wheel_needed_1g": 0.01928841995294118
+ },
+ "motors": [
+  {
+   "motor": "TT 1:48 (yellow)",
+   "v_top": 0.6658570858053943,
+   "push_N": 4.455416666666666,
+   "stall_force": 4.455416666666666,
+   "a0": 5.333357782830196,
+   "I_cruise": 0.4487801021864771,
+   "I_push": 3.145,
+   "ramp": 32.93351029566027,
+   "mass_g": 60,
+   "cost": 6.0
+  },
+  {
+   "motor": "N20 1:100",
+   "v_top": 1.0098084260713245,
+   "push_N": 4.9706092800000015,
+   "stall_force": 5.569270833333333,
+   "a0": 5.9841000000000015,
+   "I_cruise": 0.1763812961349668,
+   "I_push": 1.3228009842126252,
+   "ramp": 37.58950296485687,
+   "mass_g": 20,
+   "cost": 12.0
+  },
+  {
+   "motor": "JGA25-370 6 V 280 rpm",
+   "v_top": 0.974494801862031,
+   "push_N": 4.9706092800000015,
+   "stall_force": 25.06171875,
+   "a0": 5.9841000000000015,
+   "I_cruise": 0.24102429979029272,
+   "I_push": 1.0751850621929115,
+   "ramp": 37.58950296485687,
+   "mass_g": 190,
+   "cost": 28.0
+  },
+  {
+   "motor": "JGA25-370 12 V 300 rpm (3S)",
+   "v_top": 0.7801709466541381,
+   "push_N": 4.9706092800000015,
+   "stall_force": 17.960898437499996,
+   "a0": 5.9841000000000015,
+   "I_cruise": 0.182403464713651,
+   "I_push": 0.6379405805578874,
+   "ramp": 37.58950296485687,
+   "mass_g": 190,
+   "cost": 28.0
+  }
+ ],
+ "runtime_min": {
+  "classroom demo (mostly idle)": {
+   "2S 1300 mAh LiPo (selected)": 256.0,
+   "2S 2200 mAh LiPo": 433.0,
+   "2S 18650 (2 x 3000 mAh)": 590.0,
+   "I_avg_A": 0.24
+  },
+  "challenge run (driving)": {
+   "2S 1300 mAh LiPo (selected)": 150.0,
+   "2S 2200 mAh LiPo": 253.0,
+   "2S 18650 (2 x 3000 mAh)": 345.0,
+   "I_avg_A": 0.42
+  },
+  "pushing match (worst)": {
+   "2S 1300 mAh LiPo (selected)": 93.0,
+   "2S 2200 mAh LiPo": 157.0,
+   "2S 18650 (2 x 3000 mAh)": 215.0,
+   "I_avg_A": 0.67
+  }
+ },
+ "mechanisms": {
+  "front_stall_Nm": 0.315,
+  "scoop_Nm": 0.16832719999999995,
+  "scoop_margin": 1.8713553127480294,
+  "flap_Nm": 0.012943,
+  "spinner_ke_mJ": 0.5691998250196253,
+  "spinner_rpm_max": 60,
+  "grabber_jaw_N_per_jaw_est": 3.15
+ },
+ "mass_items": [
+  [
+   "printed chassis parts",
+   276.7
+  ],
+  [
+   "2 x drive motors JGA25-370",
+   190.0
+  ],
+  [
+   "front motor N20 + gears / shaft / bearings",
+   40.0
+  ],
+  [
+   "2S 1300 mAh LiPo",
+   75.0
+  ],
+  [
+   "ESP32, 3 x DRV8871, receiver, buck, wiring",
+   70.0
+  ],
+  [
+   "E-stop, switch, caster, hardware",
+   80.0
+  ]
+ ]
+}
