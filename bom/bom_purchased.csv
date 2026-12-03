@@ -1,0 +1,17 @@
+Part ID,Component,Description,Dimensions (mm),Material,Qty,Unit cost (CAD),Total cost (CAD),Supplier,Product link,Manufacturing / purchasing notes
+E01,ESP32 DevKit V1,"3 UARTs (iBUS receiver on UART2), PWM, encoder counter",28 x 54,-,1,12.00,12.00,electronics retailer,,
+E02,FlySky FS-i6X transmitter + FS-iA6B receiver,"2.4 GHz, iBUS output, receiver failsafe configurable",-,-,1,75.00,75.00,hobby retailer,,any iBUS / SBUS system works
+E03,DRV8871 motor driver,"3.6 A, 6.5-45 V, current limit by resistor",25 x 20,-,3,7.00,21.00,electronics retailer,,
+M01,JGA25-370 6 V 280 rpm gear motor,"4 mm D-shaft, drive",25 x 54,-,2,14.00,28.00,electronics retailer,,
+M02,N20 1:298 gear motor with encoder,"front mechanism, 3 mm D-shaft",12 x 10 x 34,-,1,9.00,9.00,electronics retailer,,
+E04,"2S 1300 mAh LiPo, hard case, XT30",,70 x 35 x 18,LiPo,1,22.00,22.00,hobby retailer,,"charge in a LiPo bag, attended"
+E05,Buck converter 5 V 3 A,ESP32 + receiver,-,-,1,5.00,5.00,electronics retailer,,
+E06,"Latching E-stop 22 mm (NC, 2 pole)",pole 1 cuts motor power; pole 2 sensed,-,-,1,9.00,9.00,electronics retailer,,
+E07,Rocker switch + 5 A blade fuse + XT30 pair,,-,-,1,6.00,6.00,electronics retailer,,
+E08,Limit microswitches,scoop down / grabber open homing,-,-,2,1.00,2.00,electronics retailer,,
+E09,"Wire, JST connectors, heat-shrink",,-,-,1,10.00,10.00,electronics retailer,,
+H01,"6 mm hex shaft, 90 mm + 2 flanged hex-bore bearings",front output,-,steel,1,12.00,12.00,robotics supplier,,
+H02,Ball caster 1/2 in,rear support,-,steel,1,4.00,4.00,robotics supplier,,
+H03,GT2 20 T pulleys (5 mm) x 2 + 6 mm belt loop 120 mm + 5 mm axle + 2 x 625 bearings,spinner module,-,-,1,14.00,14.00,3D-printer supplier,,
+H04,M3 / M4 hardware + heat-set inserts,M4 thumbscrews for attachments,-,steel,1,15.00,15.00,hardware,,
+H05,EVA foam sheet 10 mm + foam pads,"spinner paddles, grabber jaw pads",-,EVA,1,6.00,6.00,craft store,,
