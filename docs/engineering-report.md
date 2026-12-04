@@ -13,8 +13,8 @@ priorities are reliability, easy repair, modularity and safe educational use.
 
 | Item | Choice | Reason |
 |---|---|---|
-| Chassis | one PETG tub, 195 x 170 x 50 mm; pentagon with an 80 mm flat front | prints in one piece (within 250 mm), PETG survives knocks; corners reinforced with gusset bosses |
-| Wheels | 64 x 20 mm PETG hubs with TPU tyres, fully recessed in side wells | no exposed wheels at the sides; tyres replaceable |
+| Chassis | one PETG tub, 195 × 170 × 50 mm; pentagon with an 80 mm flat front | prints in one piece (within 250 mm), PETG survives knocks; corners reinforced with gusset bosses |
+| Wheels | 64 × 20 mm PETG hubs with TPU tyres, fully recessed in side wells | no exposed wheels at the sides; tyres replaceable |
 | Drive | 2 x JGA25-370 6 V 280 rpm gear motors on 2S (PWM capped at 85 %) | best push and ramp ability of the options (section 4), cheap, robust metal gearbox |
 | Support | 1/2 in ball caster at the rear, PETG skid under the nose | simple, no extra moving parts |
 | Front drive | N20 1:298 + encoder, 30 T : 30 T gear pair, 6 mm hex output shaft in flanged bearings | short enough for the narrowing nose; the encoder gives position control; the gear is guarded |
@@ -27,10 +27,10 @@ priorities are reliability, easy repair, modularity and safe educational use.
 
 | Attachment | How it works | Travel / limits | Safety |
 |---|---|---|---|
-| Lifting scoop | arms keyed on the hex shaft lift a 76 mm tray 70 deg | home switch + encoder soft limits; hard stop at the ears | rounded 2 mm lip, slow (100 rpm gearmotor), stall release |
-| Pushing wedge | fixed ramp (rounded toe) + hex-driven flap tilting 0-30 deg | encoder limits | no sharp edges (1.2 mm fillets) |
-| Articulated grabber | crank -> Scotch yoke -> slider -> two constant-length toggle links -> jaws | jaws +35 deg (open) to -2 deg (closed); solved kinematics | foam pads, about 3 N per jaw, stall release |
-| Foam spinner | hex pulley -> GT2 belt (1:1) -> forward axle with 4 EVA foam paddles | one direction, at most 60 rpm | foam paddles, full cage, kinetic energy about 0.6 mJ |
+| Lifting scoop | arms keyed on the hex shaft lift a 76 mm tray 70° | home switch + encoder soft limits; hard stop at the ears | rounded 2 mm lip, slow (100 rpm gearmotor), stall release |
+| Pushing wedge | fixed ramp (rounded toe) + hex-driven flap tilting 0-30° | encoder limits | no sharp edges (1.2 mm fillets) |
+| Articulated grabber | crank → Scotch yoke → slider → two constant-length toggle links → jaws | jaws +35° (open) to -2° (closed); solved kinematics | foam pads, about 3 N per jaw, stall release |
+| Foam spinner | hex pulley → GT2 belt (1:1) → forward axle with 4 EVA foam paddles | one direction, at most 60 rpm | foam paddles, full cage, kinetic energy about 0.6 mJ |
 
 The grabber was iterated twice using the solved kinematics. The first nub position gave almost no jaw motion; the
 second closed in the wrong direction. The final geometry closes smoothly and monotonically. The spinner's foam wheel is
@@ -48,17 +48,17 @@ Assumptions:
 
 | Option (pair) | Top speed | Pushing force | Stall force | Launch accel | Cruise / pushing current | Cost |
 |---|---|---|---|---|---|---|
-| TT 1:48 | 0.67 m/s | 4.5 N (motor limited) | 4.5 N | 5.3 m/s^2 | 0.45 / 3.2 A | $6 |
-| N20 1:100 | 1.01 m/s | 5.0 N (traction) | 5.6 N | 6.0 m/s^2 | 0.18 / 1.3 A | $12 |
-| **JGA25-370 6 V 280 rpm (selected)** | **0.97 m/s** | **5.0 N (traction)** | **25 N** | **6.0 m/s^2** | **0.24 / 1.1 A** | $28 |
-| JGA25-370 12 V on 3S | 0.78 m/s | 5.0 N (traction) | 18 N | 6.0 m/s^2 | 0.18 / 0.6 A | $28 |
+| TT 1:48 | 0.67 m/s | 4.5 N (motor limited) | 4.5 N | 5.3 m/s² | 0.45 / 3.2 A | $6 |
+| N20 1:100 | 1.01 m/s | 5.0 N (traction) | 5.6 N | 6.0 m/s² | 0.18 / 1.3 A | $12 |
+| **JGA25-370 6 V 280 rpm (selected)** | **0.97 m/s** | **5.0 N (traction)** | **25 N** | **6.0 m/s²** | **0.24 / 1.1 A** | $28 |
+| JGA25-370 12 V on 3S | 0.78 m/s | 5.0 N (traction) | 18 N | 6.0 m/s² | 0.18 / 0.6 A | $28 |
 
 * At this light mass the N20 is also traction-limited, by a margin of only about 10 %. The JGA25-370 is chosen for:
   * its metal gearbox and 4 mm shaft, which take the side loads of a direct-mounted wheel and repeated pushing impacts;
   * its large stall-force reserve (25 N against 5 N of traction). The robot slips rather than stalls, which protects
     the gearboxes and drivers.
 * The N20 option suits a lighter, younger-class build (BOM alternatives).
-* Ramps: up to the traction limit (about 37 deg on clean, dry surfaces).
+* Ramps: up to the traction limit (about 37° on clean, dry surfaces).
 * Wheel diameter: larger wheels are faster but give less force; 64 mm balances about 1 m/s with traction-limited
   pushing (`charts/wheel_diameter_comparison.png`).
 * Runtime on the 2S 1300 mAh pack (80 % usable): about 4.3 h in a mostly-idle classroom demo, 2.5 h in a driving
@@ -70,9 +70,9 @@ Assumptions:
 
 | Item | Value |
 |---|---|
-| Front motor torque at 6.3 V (N20 1:298) | about 0.32 N m at stall |
-| Scoop + 150 g payload at 72 mm | 0.17 N m; margin 1.9 |
-| Wedge flap | 0.013 N m |
+| Front motor torque at 6.3 V (N20 1:298) | about 0.32 N·m at stall |
+| Scoop + 150 g payload at 72 mm | 0.17 N·m; margin 1.9 |
+| Wedge flap | 0.013 N·m |
 | Grabber jaw force | about 3 N per jaw (foam-padded) |
 | Spinner kinetic energy at 60 rpm | about 0.6 mJ (harmless) |
 

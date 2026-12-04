@@ -17,7 +17,7 @@ mechanisms**: lifting scoop, pushing wedge, articulated grabber, and a caged foa
 
 | Item | Value |
 |---|---|
-| Footprint | 195 x 170 mm pentagon (80 mm flat front), 61 mm tall; 210 mm long including the front ears |
+| Footprint | 195 × 170 mm pentagon (80 mm flat front), 61 mm tall; 210 mm long including the front ears |
 | Mass | about 0.73 kg (chassis) + 40-80 g per attachment |
 | Drive | 2 x JGA25-370 6 V 280 rpm, 64 mm wheels, 2S LiPo |
 | Top speed | about 0.97 m/s |
@@ -34,8 +34,8 @@ mechanisms**: lifting scoop, pushing wedge, articulated grabber, and a caged foa
   * separate battery and electronics bays.
 * **Attachment interface:** a driven hex shaft plus 6 x M4 thumbscrew holes. Swap an attachment in about a minute.
   Each attachment has its own CAD folder.
-* **Grabber:** crank -> Scotch yoke -> slider -> two constant-length toggle links -> jaws. The jaw angle is solved, not
-  animated: +35 deg open to -2 deg closed.
+* **Grabber:** crank → Scotch yoke → slider → two constant-length toggle links → jaws. The jaw angle is solved, not
+  animated: +35° open to -2° closed.
 * **Safety:**
   * the robot arms only with the sticks centred;
   * 100 ms signal-loss stop, plus the receiver failsafe set to disarm;

@@ -22,7 +22,7 @@ None of these tests has been performed for this repository. Record the results i
 |---|---|---|
 | 10 | Top speed over 3 m (timed, 3 runs) | about 0.97 m/s estimate |
 | 11 | Pushing force (luggage scale against a wall) | about 5 N (traction-limited) estimate |
-| 12 | Ramp climb (board at increasing angle) | traction limit about 37 deg on clean surfaces |
+| 12 | Ramp climb (board at increasing angle) | traction limit about 37° on clean surfaces |
 | 13 | Runtime (challenge-style driving until low-battery stop) | about 2.5 h estimate |
 | 14 | Each attachment: 20 cycles with the test objects | no binding, limits respected |
 

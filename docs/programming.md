@@ -31,6 +31,6 @@ unit-tested on a PC (`pytest tests/test_firmware_logic.py`). The firmware compil
 |---|---|---|
 | `DRIVE_MAX` | 0.85 | voltage cap for the 6 V motors on 2S |
 | `ACCEL` | 2.5 /s | drive slew limit |
-| `FRONT_LIMIT` | 70 deg | front mechanism travel after homing |
+| `FRONT_LIMIT` | 70° | front mechanism travel after homing |
 | `FRONT_MAX` | 0.8 | front motor power cap |
 | `VBAT_LOW` | 6.6 V | low-battery stop |
